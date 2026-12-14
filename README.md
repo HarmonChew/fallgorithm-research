@@ -1,37 +1,31 @@
-# fallgorithm
+# Fallgorithm research archive
 
-Fallgorithm is a small workspace for incremental AI experiments with the
-headless [Block Stack](../block-stack/README.md) game. Stage 0 is a connection
-test: send a fixed controller script to the native simulation, save the outcome,
-and replay the executed inputs to check it. Experiment 001 adds the first
-playing algorithms on top of that path: a one-piece greedy placement heuristic
-and a uniform random legal-placement baseline. Experiment 002 adds a path-aware
-agent: it only aims at placements its own frame controller can really execute
-under the engine's gravity, and it uses the player-visible next piece for one
-piece of lookahead. Experiment 003 records the per-step clear-size breakdown
-(singles, doubles, triples and Tetrises) the line total alone discards, and adds
-a Tetris-oriented agent on 002's reachable set. Experiment 004 adds a bounded
-well plan: a designated well column, an explicit stack-height budget and a
-spend-or-abandon rule at a self-tracked I-drought bound, on the same reachable
-set, with the declared objective of whichever agent a suite selects recorded and
-replayed. Experiment 005 adds a budgeted search planner: it keeps Experiment
-004's well plan as its leaf evaluation and searches one piece deeper over
-plausible unseen pieces under a deterministic integer node budget; its agent
-file is registered at runtime by the normal launcher so the sources Experiment
-004's retained identity covers stay untouched. Experiment 006 adds
-`survival_plan`: the same search with a lower stack-height budget from level 28,
-where pieces start falling one row per frame. Experiment 008 measures that
-evaluation in BetaTetris's benchmark format, with human-like tap speed and
-reaction time. Experiment 009 is the first machine learning: it tunes the evaluation
-numbers with the cross-entropy method (CEM). Experiment 010 swaps the fixed-route
-movement model for a complete reachability search (`reach.py`). Experiment 011 ports
-that agent to C++ (`native/`): the same games, about 130 times faster.
-Development proceeds one measured experiment at a time, reusing this engine
-connection and recording path.
+Fallgorithm plays classic NES Tetris under limits on tapping and reaction time. It finds reachable moves, looks ahead up to three unknown pieces and learns to estimate future points from its own search. This repository preserves the experiments, code and evidence behind the final agents. Score research ended in December 2026.
 
-## Quick start
+[Read the paper](https://harmonchew.github.io/fallgorithm/) · [Download v1.0](https://github.com/HarmonChew/fallgorithm/releases/tag/v1.0) · [Research edition](docs/content.md) · [Try Live AI](https://block-stack-web.harmonchew.dev/) · [Reproduce the figures](REPRODUCE.md) · [Browse the experiments](experiments/README.md) · [Why we stopped](experiments/REPLAN-2026-12.md)
 
-After setup (below), one command opens a menu for every experiment:
+| Limit | Final agent | Held-out mean · 1,000 games | Comparison mean · 2,000 games | Lead over BetaTetris Normal/high · 95% interval |
+|---|---|---:|---:|---:|
+| 20 Hz | [v36](experiments/036-20hz-full-reteach/notes.md) | 1,915,044 | 1,928,637 | +48,795 (+36,860 to +60,725) |
+| 30 Hz | [d3v18](experiments/041-30hz-deeper-search/notes.md) | 2,567,392 | 2,580,785 | +118,546 (+103,835 to +132,829) |
+
+Only 30 Hz met the target of a 100,000-point lead with a lower bound above 50,000. Both agents start at level 18 and wait 18 frames before using the next piece. The clock pauses during search. The comparison uses separate games and slightly different randomizers and input rules. Experiments 058 and 059 investigate real-time performance separately.
+
+## Watch and check the recordings
+
+Run these commands from the repository root, then open [the paper](http://localhost:8000/#game-demo). The replay check requires Node.js. The interactive page needs an HTTP server.
+
+```sh
+sha256sum -c SHA256SUMS
+node docs/static/js/check-games.mjs
+python3 -m http.server --bind 127.0.0.1 -d docs 8000
+```
+
+## Historical launcher
+
+The menu covers the early experiments with launcher support. Later experiments use the dedicated programs in their records. The original run and replay instructions follow.
+
+After setup (below), one command opens the historical experiment menu:
 
 ```sh
 .venv/bin/fallgorithm
@@ -498,14 +492,3 @@ retained here: the dependency is identified by
 not reconstructed, and no clean reproducible-dependency CI is claimed.
 `runs/`, `.build/`, `.venv/`, caches, and future large model files are ignored.
 Temporary run output is disposable.
-
-## Later stages
-
-The runner can keep supplying observations and accepting one frame mask at a
-time. Experiment 001 adds the hand-written greedy placement heuristic and its
-random baseline, Experiment 002 the path-aware one-piece-lookahead agent,
-Experiment 003 the Tetris-oriented objective on 002's reachable set,
-Experiment 004 the bounded well plan, Experiment 005 the budgeted search
-planner, and Experiment 006 the level-29 survival budget; later experiments can add a learned evaluator or a learned frame
-controller on the same engine connection and run-recording workflow. None of
-those later stages is implemented yet.

@@ -42,7 +42,7 @@
       col.appendChild(heading);
     }
     body = document.createElement('div');
-    body.className = 'content has-text-justified';
+    body.className = 'content has-text-left';
     col.appendChild(body);
     root.appendChild(section);
   };

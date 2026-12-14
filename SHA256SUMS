@@ -1,0 +1,5 @@
+6d6883a4f2e6db8bc65f98e6fab4ab84b4fb389425bedf3010b35f94eb523239  experiments/030-v29-search-taught/value_sweep8.bin
+7c18dacf375b7e9d0541cf03b2d043c7e0d6112b19c20dbcada82271661599f5  experiments/031-v39-retuned-cap/value_sweep5.bin
+33fc13e7ce19e9e7c0a666fff7fb2571f2df0d540d2a951b900cdb62f9ca36ef  experiments/032-v18-search-taught/value_sweep9.bin
+ee9162c2de132cf7574e4181270ae7f49c9e00ea1bfa01eaa4402b27d409d580  experiments/036-20hz-full-reteach/stage2/value_sweep2.bin
+43dc7d40328e760b43a3e4e0d648d3f498672bd9809c7e6a797d87ea83e4d166  experiments/036-20hz-full-reteach/stage3/value_sweep1.bin

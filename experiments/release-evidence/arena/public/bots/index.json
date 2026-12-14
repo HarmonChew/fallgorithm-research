@@ -1,0 +1,1829 @@
+{
+ "engine": "block-stack 4d46782",
+ "fallgorithm": "5cb6fb5",
+ "ruleset": "classic_ntsc_double_killscreen",
+ "levels": [
+  9,
+  18
+ ],
+ "seeds": [
+  167,
+  753,
+  1622,
+  5002,
+  5291,
+  5877,
+  5944,
+  6426,
+  6727,
+  7258,
+  7632,
+  7807,
+  9234,
+  13778,
+  14634,
+  15725,
+  16484,
+  16951,
+  18825,
+  18849,
+  19145,
+  20251,
+  20594,
+  20938,
+  22309,
+  22785,
+  23373,
+  23826,
+  24173,
+  24665,
+  26033,
+  26094,
+  26135,
+  27566,
+  27671,
+  27882,
+  28908,
+  29469,
+  29980,
+  30217,
+  32132,
+  32172,
+  32181,
+  32667,
+  32933,
+  33185,
+  33543,
+  33659,
+  34384,
+  35263,
+  35902,
+  36337,
+  36475,
+  36534,
+  37524,
+  37843,
+  38386,
+  38439,
+  39333,
+  39390,
+  40253,
+  40730,
+  41794,
+  42258,
+  42415,
+  44525,
+  44904,
+  46136,
+  46588,
+  46951,
+  47390,
+  47877,
+  48888,
+  49162,
+  49220,
+  50340,
+  50665,
+  50894,
+  51340,
+  52596,
+  52766,
+  53397,
+  53528,
+  55208,
+  55562,
+  56361,
+  56804,
+  56835,
+  57373,
+  57441,
+  57942,
+  58391,
+  58643,
+  60081,
+  60904,
+  62348,
+  62453,
+  64220,
+  65465,
+  65514
+ ],
+ "bots": [
+  {
+   "id": "rookie",
+   "name": "Rookie",
+   "style": "sloppy",
+   "tap_hz": 6,
+   "reaction_ms": 700,
+   "blurb": "Slow hands, leaves holes, never plans for Tetrises.",
+   "typical": {
+    "9": {
+     "score": 82440,
+     "lines": 137
+    },
+    "18": {
+     "score": 13490,
+     "lines": 15
+    }
+   },
+   "agents": {
+    "9": "012",
+    "18": "012"
+   }
+  },
+  {
+   "id": "club",
+   "name": "Club Player",
+   "style": "sloppy",
+   "tap_hz": 10,
+   "reaction_ms": 400,
+   "blurb": "Quicker, but still leaves holes and takes whatever lines it can.",
+   "typical": {
+    "9": {
+     "score": 136940,
+     "lines": 194
+    },
+    "18": {
+     "score": 119420,
+     "lines": 112
+    }
+   },
+   "agents": {
+    "9": "012",
+    "18": "012"
+   }
+  },
+  {
+   "id": "pro",
+   "name": "Pro",
+   "style": "full",
+   "tap_hz": 15,
+   "reaction_ms": 300,
+   "blurb": "Fallgorithm's full evaluation at a human 15 taps a second.",
+   "typical": {
+    "9": {
+     "score": 572750,
+     "lines": 292
+    },
+    "18": {
+     "score": 611270,
+     "lines": 233
+    }
+   },
+   "agents": {
+    "9": "012",
+    "18": "012"
+   }
+  },
+  {
+   "id": "master",
+   "name": "Master",
+   "style": "full",
+   "tap_hz": 20,
+   "reaction_ms": 300,
+   "blurb": "Fallgorithm's 20 Hz record agent (v36) at level 18, Experiment 012 at level 9. Builds for Tetrises at 20 taps a second.",
+   "typical": {
+    "9": {
+     "score": 702870,
+     "lines": 316
+    },
+    "18": {
+     "score": 1976690,
+     "lines": 334
+    }
+   },
+   "agents": {
+    "9": "012",
+    "18": "036 v36"
+   }
+  },
+  {
+   "id": "fallgorithm",
+   "name": "Fallgorithm",
+   "style": "full",
+   "tap_hz": 30,
+   "reaction_ms": 300,
+   "blurb": "Fallgorithm's 30 Hz record agent (d3v18) at level 18, Experiment 012 at level 9: the BetaTetris benchmark format.",
+   "typical": {
+    "9": {
+     "score": 949900,
+     "lines": 422
+    },
+    "18": {
+     "score": 2655100,
+     "lines": 429
+    }
+   },
+   "agents": {
+    "9": "012",
+    "18": "041 d3v18"
+   }
+  }
+ ],
+ "games": {
+  "18/master": [
+   {
+    "seed": 167,
+    "score": 2012760,
+    "lines": 335,
+    "frames": 39626,
+    "end": "game_over",
+    "hash": "d51bcde18cab02c6"
+   },
+   {
+    "seed": 753,
+    "score": 2067320,
+    "lines": 332,
+    "frames": 39311,
+    "end": "game_over",
+    "hash": "e64ffa41851d3257"
+   },
+   {
+    "seed": 1622,
+    "score": 2006600,
+    "lines": 333,
+    "frames": 38863,
+    "end": "game_over",
+    "hash": "2a736437d62363c6"
+   },
+   {
+    "seed": 5002,
+    "score": 2177840,
+    "lines": 336,
+    "frames": 39722,
+    "end": "game_over",
+    "hash": "ebb1418285c17fe0"
+   },
+   {
+    "seed": 5291,
+    "score": 1916280,
+    "lines": 333,
+    "frames": 38006,
+    "end": "game_over",
+    "hash": "a5590b89fb00c920"
+   },
+   {
+    "seed": 5877,
+    "score": 1928200,
+    "lines": 329,
+    "frames": 40007,
+    "end": "game_over",
+    "hash": "91ea482565f79c30"
+   },
+   {
+    "seed": 5944,
+    "score": 1880200,
+    "lines": 334,
+    "frames": 39835,
+    "end": "game_over",
+    "hash": "cf836023ee51f6c1"
+   },
+   {
+    "seed": 6426,
+    "score": 2037720,
+    "lines": 336,
+    "frames": 39601,
+    "end": "game_over",
+    "hash": "7353a4d1f77f18c3"
+   },
+   {
+    "seed": 6727,
+    "score": 1891880,
+    "lines": 331,
+    "frames": 38368,
+    "end": "game_over",
+    "hash": "bccf666725ecc560"
+   },
+   {
+    "seed": 7258,
+    "score": 1970000,
+    "lines": 332,
+    "frames": 40398,
+    "end": "game_over",
+    "hash": "e366af94c9f211aa"
+   },
+   {
+    "seed": 7632,
+    "score": 1942760,
+    "lines": 333,
+    "frames": 39431,
+    "end": "game_over",
+    "hash": "3d4075c284124827"
+   },
+   {
+    "seed": 7807,
+    "score": 2064500,
+    "lines": 337,
+    "frames": 39908,
+    "end": "game_over",
+    "hash": "73c12da123347c7a"
+   },
+   {
+    "seed": 9234,
+    "score": 1912260,
+    "lines": 334,
+    "frames": 39416,
+    "end": "game_over",
+    "hash": "bb34f430385f93a4"
+   },
+   {
+    "seed": 13778,
+    "score": 1966160,
+    "lines": 328,
+    "frames": 39936,
+    "end": "game_over",
+    "hash": "f123b902f73555d1"
+   },
+   {
+    "seed": 14634,
+    "score": 2057040,
+    "lines": 336,
+    "frames": 39943,
+    "end": "game_over",
+    "hash": "8343aa7698341cef"
+   },
+   {
+    "seed": 15725,
+    "score": 1319040,
+    "lines": 234,
+    "frames": 31792,
+    "end": "game_over",
+    "hash": "7d83a76dd1352c3e"
+   },
+   {
+    "seed": 16484,
+    "score": 1861640,
+    "lines": 335,
+    "frames": 39527,
+    "end": "game_over",
+    "hash": "cadd3eb14ae5802e"
+   },
+   {
+    "seed": 16951,
+    "score": 1970400,
+    "lines": 334,
+    "frames": 39002,
+    "end": "game_over",
+    "hash": "8c6e248dc0c6f60e"
+   },
+   {
+    "seed": 18825,
+    "score": 1994620,
+    "lines": 333,
+    "frames": 39219,
+    "end": "game_over",
+    "hash": "e644cd17161c55c9"
+   },
+   {
+    "seed": 18849,
+    "score": 1930700,
+    "lines": 333,
+    "frames": 38164,
+    "end": "game_over",
+    "hash": "35c7e67b2ba9064a"
+   },
+   {
+    "seed": 19145,
+    "score": 2006060,
+    "lines": 332,
+    "frames": 38385,
+    "end": "game_over",
+    "hash": "fd0cce56a5b3b6ff"
+   },
+   {
+    "seed": 20251,
+    "score": 1924040,
+    "lines": 333,
+    "frames": 39131,
+    "end": "game_over",
+    "hash": "548375b5707b33c5"
+   },
+   {
+    "seed": 20594,
+    "score": 2014300,
+    "lines": 335,
+    "frames": 39662,
+    "end": "game_over",
+    "hash": "380e8599b4807142"
+   },
+   {
+    "seed": 20938,
+    "score": 1975320,
+    "lines": 333,
+    "frames": 39123,
+    "end": "game_over",
+    "hash": "4cabefb76dd02513"
+   },
+   {
+    "seed": 22309,
+    "score": 1881580,
+    "lines": 328,
+    "frames": 37914,
+    "end": "game_over",
+    "hash": "87c037d02cc80f0a"
+   },
+   {
+    "seed": 22785,
+    "score": 1948560,
+    "lines": 331,
+    "frames": 40021,
+    "end": "game_over",
+    "hash": "caa03384618c9149"
+   },
+   {
+    "seed": 23373,
+    "score": 1981060,
+    "lines": 338,
+    "frames": 38964,
+    "end": "game_over",
+    "hash": "3244a360ba36fe36"
+   },
+   {
+    "seed": 23826,
+    "score": 745240,
+    "lines": 157,
+    "frames": 23972,
+    "end": "game_over",
+    "hash": "da4010e72cc9c6fc"
+   },
+   {
+    "seed": 24173,
+    "score": 2229600,
+    "lines": 336,
+    "frames": 39499,
+    "end": "game_over",
+    "hash": "f9a6c9349f69edaa"
+   },
+   {
+    "seed": 24665,
+    "score": 1956820,
+    "lines": 333,
+    "frames": 39633,
+    "end": "game_over",
+    "hash": "2de81dfd1eac0021"
+   },
+   {
+    "seed": 26033,
+    "score": 1982380,
+    "lines": 332,
+    "frames": 38294,
+    "end": "game_over",
+    "hash": "42b6c1803de7b8b8"
+   },
+   {
+    "seed": 26094,
+    "score": 2068960,
+    "lines": 333,
+    "frames": 39390,
+    "end": "game_over",
+    "hash": "40306d11eb0c14b6"
+   },
+   {
+    "seed": 26135,
+    "score": 1883840,
+    "lines": 334,
+    "frames": 39032,
+    "end": "game_over",
+    "hash": "9ab53dce900eb000"
+   },
+   {
+    "seed": 27566,
+    "score": 1976980,
+    "lines": 332,
+    "frames": 38885,
+    "end": "game_over",
+    "hash": "1e7a6db82a46c060"
+   },
+   {
+    "seed": 27671,
+    "score": 1354340,
+    "lines": 252,
+    "frames": 33557,
+    "end": "game_over",
+    "hash": "0d073e5a014e3371"
+   },
+   {
+    "seed": 27882,
+    "score": 2107940,
+    "lines": 336,
+    "frames": 38493,
+    "end": "game_over",
+    "hash": "f88542f52e6a99b5"
+   },
+   {
+    "seed": 28908,
+    "score": 2074000,
+    "lines": 337,
+    "frames": 38813,
+    "end": "game_over",
+    "hash": "a5d943d4e3ff573e"
+   },
+   {
+    "seed": 29469,
+    "score": 2199040,
+    "lines": 335,
+    "frames": 40805,
+    "end": "game_over",
+    "hash": "fa6de1d7d6dc1172"
+   },
+   {
+    "seed": 29980,
+    "score": 2090020,
+    "lines": 335,
+    "frames": 39150,
+    "end": "game_over",
+    "hash": "979c443bd54c4930"
+   },
+   {
+    "seed": 30217,
+    "score": 2027120,
+    "lines": 337,
+    "frames": 38494,
+    "end": "game_over",
+    "hash": "de436ba916254c36"
+   },
+   {
+    "seed": 32132,
+    "score": 2183200,
+    "lines": 336,
+    "frames": 39039,
+    "end": "game_over",
+    "hash": "c7f659f598b3d34d"
+   },
+   {
+    "seed": 32172,
+    "score": 1666280,
+    "lines": 334,
+    "frames": 39606,
+    "end": "game_over",
+    "hash": "1b12b0a5b470a351"
+   },
+   {
+    "seed": 32181,
+    "score": 2144940,
+    "lines": 336,
+    "frames": 39463,
+    "end": "game_over",
+    "hash": "900b48aabbf3018d"
+   },
+   {
+    "seed": 32667,
+    "score": 1930400,
+    "lines": 332,
+    "frames": 38672,
+    "end": "game_over",
+    "hash": "8692c65c0a01d8dd"
+   },
+   {
+    "seed": 32933,
+    "score": 2074340,
+    "lines": 333,
+    "frames": 39612,
+    "end": "game_over",
+    "hash": "20c304d000320125"
+   },
+   {
+    "seed": 33185,
+    "score": 1905600,
+    "lines": 334,
+    "frames": 38428,
+    "end": "game_over",
+    "hash": "969e8805873f8e5a"
+   },
+   {
+    "seed": 33543,
+    "score": 2018820,
+    "lines": 337,
+    "frames": 38931,
+    "end": "game_over",
+    "hash": "5e951874ebedbb75"
+   },
+   {
+    "seed": 33659,
+    "score": 2016500,
+    "lines": 329,
+    "frames": 38152,
+    "end": "game_over",
+    "hash": "fa62b4cddec9fcb4"
+   },
+   {
+    "seed": 34384,
+    "score": 1826340,
+    "lines": 334,
+    "frames": 37903,
+    "end": "game_over",
+    "hash": "6f3c267c6865133d"
+   },
+   {
+    "seed": 35263,
+    "score": 1954660,
+    "lines": 333,
+    "frames": 38366,
+    "end": "game_over",
+    "hash": "4ad189accd339ea6"
+   },
+   {
+    "seed": 35902,
+    "score": 2001340,
+    "lines": 338,
+    "frames": 40006,
+    "end": "game_over",
+    "hash": "c6d259fffbd4cd01"
+   },
+   {
+    "seed": 36337,
+    "score": 1655580,
+    "lines": 322,
+    "frames": 38056,
+    "end": "game_over",
+    "hash": "c1ed942ecf11251c"
+   },
+   {
+    "seed": 36475,
+    "score": 1872000,
+    "lines": 335,
+    "frames": 38063,
+    "end": "game_over",
+    "hash": "ab418fd96df315d0"
+   },
+   {
+    "seed": 36534,
+    "score": 1626580,
+    "lines": 298,
+    "frames": 35606,
+    "end": "game_over",
+    "hash": "3e43386a4c865339"
+   },
+   {
+    "seed": 37524,
+    "score": 2039680,
+    "lines": 335,
+    "frames": 39006,
+    "end": "game_over",
+    "hash": "94a0d2b34664dc14"
+   },
+   {
+    "seed": 37843,
+    "score": 2086800,
+    "lines": 336,
+    "frames": 39713,
+    "end": "game_over",
+    "hash": "18fb46cd42be1ba1"
+   },
+   {
+    "seed": 38386,
+    "score": 2007260,
+    "lines": 335,
+    "frames": 37817,
+    "end": "game_over",
+    "hash": "bd09ca183f0b4b8e"
+   },
+   {
+    "seed": 38439,
+    "score": 1995060,
+    "lines": 334,
+    "frames": 39215,
+    "end": "game_over",
+    "hash": "99f60680ee8e7b1e"
+   },
+   {
+    "seed": 39333,
+    "score": 470820,
+    "lines": 124,
+    "frames": 18952,
+    "end": "game_over",
+    "hash": "d1912e7a12ce1ca5"
+   },
+   {
+    "seed": 39390,
+    "score": 2144280,
+    "lines": 334,
+    "frames": 39089,
+    "end": "game_over",
+    "hash": "054fb6d5b06db46e"
+   },
+   {
+    "seed": 40253,
+    "score": 1445300,
+    "lines": 274,
+    "frames": 33917,
+    "end": "game_over",
+    "hash": "ac0ef906acfacd01"
+   },
+   {
+    "seed": 40730,
+    "score": 2057440,
+    "lines": 337,
+    "frames": 39481,
+    "end": "game_over",
+    "hash": "402ccdfaf76c3b87"
+   },
+   {
+    "seed": 41794,
+    "score": 2154180,
+    "lines": 336,
+    "frames": 39686,
+    "end": "game_over",
+    "hash": "96a64ae0c82d0a43"
+   },
+   {
+    "seed": 42258,
+    "score": 2062540,
+    "lines": 335,
+    "frames": 38901,
+    "end": "game_over",
+    "hash": "c08877c862c3216f"
+   },
+   {
+    "seed": 42415,
+    "score": 2038940,
+    "lines": 334,
+    "frames": 39290,
+    "end": "game_over",
+    "hash": "a64989e6cb236ea7"
+   },
+   {
+    "seed": 44525,
+    "score": 2090480,
+    "lines": 329,
+    "frames": 39692,
+    "end": "game_over",
+    "hash": "a223176f2366b8cf"
+   },
+   {
+    "seed": 44904,
+    "score": 2097760,
+    "lines": 335,
+    "frames": 38738,
+    "end": "game_over",
+    "hash": "00a97e5f3898015f"
+   },
+   {
+    "seed": 46136,
+    "score": 1882260,
+    "lines": 333,
+    "frames": 39372,
+    "end": "game_over",
+    "hash": "8981e53758aec946"
+   },
+   {
+    "seed": 46588,
+    "score": 1932140,
+    "lines": 337,
+    "frames": 38476,
+    "end": "game_over",
+    "hash": "53dc8c0ef62a43dd"
+   },
+   {
+    "seed": 46951,
+    "score": 2093900,
+    "lines": 334,
+    "frames": 40330,
+    "end": "game_over",
+    "hash": "8f4e74b277ef3265"
+   },
+   {
+    "seed": 47390,
+    "score": 1957740,
+    "lines": 332,
+    "frames": 39291,
+    "end": "game_over",
+    "hash": "ec89f618fe047b90"
+   },
+   {
+    "seed": 47877,
+    "score": 1621380,
+    "lines": 309,
+    "frames": 37293,
+    "end": "game_over",
+    "hash": "c3fdf31c4158d539"
+   },
+   {
+    "seed": 48888,
+    "score": 2164320,
+    "lines": 336,
+    "frames": 39128,
+    "end": "game_over",
+    "hash": "b2af141f16f3e702"
+   },
+   {
+    "seed": 49162,
+    "score": 1976400,
+    "lines": 339,
+    "frames": 39704,
+    "end": "game_over",
+    "hash": "b1ba650fa6ec98a1"
+   },
+   {
+    "seed": 49220,
+    "score": 2088940,
+    "lines": 333,
+    "frames": 39494,
+    "end": "game_over",
+    "hash": "fb98244e253f77f0"
+   },
+   {
+    "seed": 50340,
+    "score": 1862440,
+    "lines": 337,
+    "frames": 39509,
+    "end": "game_over",
+    "hash": "62b5fc1f8c53f519"
+   },
+   {
+    "seed": 50665,
+    "score": 1988540,
+    "lines": 334,
+    "frames": 38848,
+    "end": "game_over",
+    "hash": "263bcbb20fb2a4dc"
+   },
+   {
+    "seed": 50894,
+    "score": 1581260,
+    "lines": 283,
+    "frames": 35392,
+    "end": "game_over",
+    "hash": "680378505abe606a"
+   },
+   {
+    "seed": 51340,
+    "score": 1864380,
+    "lines": 329,
+    "frames": 38635,
+    "end": "game_over",
+    "hash": "e121549932bc2ccc"
+   },
+   {
+    "seed": 52596,
+    "score": 2024760,
+    "lines": 336,
+    "frames": 40075,
+    "end": "game_over",
+    "hash": "a3df7d143c580b74"
+   },
+   {
+    "seed": 52766,
+    "score": 2024540,
+    "lines": 336,
+    "frames": 38794,
+    "end": "game_over",
+    "hash": "1099ce7c93ca0d56"
+   },
+   {
+    "seed": 53397,
+    "score": 1859360,
+    "lines": 335,
+    "frames": 38978,
+    "end": "game_over",
+    "hash": "06d32329a4e00b0e"
+   },
+   {
+    "seed": 53528,
+    "score": 1911680,
+    "lines": 339,
+    "frames": 39906,
+    "end": "game_over",
+    "hash": "0cf7fbb3db035524"
+   },
+   {
+    "seed": 55208,
+    "score": 2140080,
+    "lines": 340,
+    "frames": 40002,
+    "end": "game_over",
+    "hash": "9bf3a5868e858495"
+   },
+   {
+    "seed": 55562,
+    "score": 1914680,
+    "lines": 334,
+    "frames": 40181,
+    "end": "game_over",
+    "hash": "c201a33028d4c57c"
+   },
+   {
+    "seed": 56361,
+    "score": 1905020,
+    "lines": 334,
+    "frames": 39858,
+    "end": "game_over",
+    "hash": "ea946ddbd44e7046"
+   },
+   {
+    "seed": 56804,
+    "score": 1702060,
+    "lines": 301,
+    "frames": 36091,
+    "end": "game_over",
+    "hash": "0ba39c0a7f85f237"
+   },
+   {
+    "seed": 56835,
+    "score": 443080,
+    "lines": 112,
+    "frames": 16544,
+    "end": "game_over",
+    "hash": "9dde78cc724a053f"
+   },
+   {
+    "seed": 57373,
+    "score": 1870480,
+    "lines": 329,
+    "frames": 39341,
+    "end": "game_over",
+    "hash": "c96ce89261ad8b38"
+   },
+   {
+    "seed": 57441,
+    "score": 1933980,
+    "lines": 339,
+    "frames": 39581,
+    "end": "game_over",
+    "hash": "ba69433335dc0726"
+   },
+   {
+    "seed": 57942,
+    "score": 2085420,
+    "lines": 333,
+    "frames": 38091,
+    "end": "game_over",
+    "hash": "da3aeccd4b12a4b5"
+   },
+   {
+    "seed": 58391,
+    "score": 2050580,
+    "lines": 332,
+    "frames": 39250,
+    "end": "game_over",
+    "hash": "e41cb7a5900e486e"
+   },
+   {
+    "seed": 58643,
+    "score": 1909760,
+    "lines": 337,
+    "frames": 39936,
+    "end": "game_over",
+    "hash": "be45a27219c9563a"
+   },
+   {
+    "seed": 60081,
+    "score": 2064460,
+    "lines": 337,
+    "frames": 38776,
+    "end": "game_over",
+    "hash": "a9779eaa7d47f44e"
+   },
+   {
+    "seed": 60904,
+    "score": 2040160,
+    "lines": 337,
+    "frames": 38724,
+    "end": "game_over",
+    "hash": "05368895382758a0"
+   },
+   {
+    "seed": 62348,
+    "score": 2067460,
+    "lines": 330,
+    "frames": 38745,
+    "end": "game_over",
+    "hash": "c25adf3fdcea0a1c"
+   },
+   {
+    "seed": 62453,
+    "score": 1795780,
+    "lines": 290,
+    "frames": 36686,
+    "end": "game_over",
+    "hash": "c5d19a9135f12698"
+   },
+   {
+    "seed": 64220,
+    "score": 2049100,
+    "lines": 334,
+    "frames": 39894,
+    "end": "game_over",
+    "hash": "7e5a12ac36aaebe9"
+   },
+   {
+    "seed": 65465,
+    "score": 1965920,
+    "lines": 333,
+    "frames": 39408,
+    "end": "game_over",
+    "hash": "ddf67bdf7981d677"
+   },
+   {
+    "seed": 65514,
+    "score": 1825800,
+    "lines": 332,
+    "frames": 39284,
+    "end": "game_over",
+    "hash": "6d7053c145721214"
+   }
+  ],
+  "18/fallgorithm": [
+   {
+    "seed": 167,
+    "score": 2703360,
+    "lines": 429,
+    "frames": 46232,
+    "end": "game_over",
+    "hash": "a4fb7afcef092b6c"
+   },
+   {
+    "seed": 753,
+    "score": 2362960,
+    "lines": 354,
+    "frames": 40564,
+    "end": "game_over",
+    "hash": "1e32cd532a089563"
+   },
+   {
+    "seed": 1622,
+    "score": 2692080,
+    "lines": 429,
+    "frames": 45576,
+    "end": "game_over",
+    "hash": "e495764776a3efc5"
+   },
+   {
+    "seed": 5002,
+    "score": 2546700,
+    "lines": 429,
+    "frames": 45229,
+    "end": "game_over",
+    "hash": "9b27c814fa6f7a38"
+   },
+   {
+    "seed": 5291,
+    "score": 2884640,
+    "lines": 433,
+    "frames": 45598,
+    "end": "line_cap",
+    "hash": "3375cb6f4820919b"
+   },
+   {
+    "seed": 5877,
+    "score": 2819780,
+    "lines": 432,
+    "frames": 44554,
+    "end": "line_cap",
+    "hash": "76a8cb79befe2b43"
+   },
+   {
+    "seed": 5944,
+    "score": 2711540,
+    "lines": 431,
+    "frames": 44797,
+    "end": "line_cap",
+    "hash": "2c292774303cf15d"
+   },
+   {
+    "seed": 6426,
+    "score": 2769700,
+    "lines": 432,
+    "frames": 45045,
+    "end": "line_cap",
+    "hash": "25e53acaca3ef4a4"
+   },
+   {
+    "seed": 6727,
+    "score": 1407680,
+    "lines": 248,
+    "frames": 32783,
+    "end": "game_over",
+    "hash": "98c9ac1c6ed2e596"
+   },
+   {
+    "seed": 7258,
+    "score": 2678120,
+    "lines": 433,
+    "frames": 45482,
+    "end": "line_cap",
+    "hash": "8b3c8810d6aa1368"
+   },
+   {
+    "seed": 7632,
+    "score": 2847320,
+    "lines": 428,
+    "frames": 44879,
+    "end": "game_over",
+    "hash": "7a03aaaaffce4525"
+   },
+   {
+    "seed": 7807,
+    "score": 2570120,
+    "lines": 432,
+    "frames": 43860,
+    "end": "line_cap",
+    "hash": "964df5bdcb93f763"
+   },
+   {
+    "seed": 9234,
+    "score": 2479220,
+    "lines": 409,
+    "frames": 44240,
+    "end": "game_over",
+    "hash": "a600086f2154d324"
+   },
+   {
+    "seed": 13778,
+    "score": 2546400,
+    "lines": 411,
+    "frames": 44250,
+    "end": "game_over",
+    "hash": "4c230dbb12aa9f2d"
+   },
+   {
+    "seed": 14634,
+    "score": 2511840,
+    "lines": 429,
+    "frames": 44510,
+    "end": "game_over",
+    "hash": "2342852316c3d1a7"
+   },
+   {
+    "seed": 15725,
+    "score": 2566060,
+    "lines": 413,
+    "frames": 43842,
+    "end": "game_over",
+    "hash": "286d9edf5d726794"
+   },
+   {
+    "seed": 16484,
+    "score": 2762860,
+    "lines": 422,
+    "frames": 45293,
+    "end": "game_over",
+    "hash": "fa693f64c790afe2"
+   },
+   {
+    "seed": 16951,
+    "score": 2847460,
+    "lines": 433,
+    "frames": 44859,
+    "end": "line_cap",
+    "hash": "b3f8e11aeb1d8ef1"
+   },
+   {
+    "seed": 18825,
+    "score": 2588960,
+    "lines": 427,
+    "frames": 44928,
+    "end": "game_over",
+    "hash": "9dd6739e7ab66543"
+   },
+   {
+    "seed": 18849,
+    "score": 2743480,
+    "lines": 429,
+    "frames": 44989,
+    "end": "game_over",
+    "hash": "b66500a7c0aa230c"
+   },
+   {
+    "seed": 19145,
+    "score": 2893460,
+    "lines": 427,
+    "frames": 44893,
+    "end": "game_over",
+    "hash": "b34dd8d52497f790"
+   },
+   {
+    "seed": 20251,
+    "score": 2508620,
+    "lines": 429,
+    "frames": 44617,
+    "end": "game_over",
+    "hash": "f9ac7946e7ed708e"
+   },
+   {
+    "seed": 20594,
+    "score": 2981180,
+    "lines": 429,
+    "frames": 44970,
+    "end": "game_over",
+    "hash": "63c0b741d56a1b9b"
+   },
+   {
+    "seed": 20938,
+    "score": 2443740,
+    "lines": 371,
+    "frames": 41466,
+    "end": "game_over",
+    "hash": "8ad24fca2345e438"
+   },
+   {
+    "seed": 22309,
+    "score": 2288920,
+    "lines": 350,
+    "frames": 39544,
+    "end": "game_over",
+    "hash": "0fdd595b04b37c38"
+   },
+   {
+    "seed": 22785,
+    "score": 2738720,
+    "lines": 433,
+    "frames": 45174,
+    "end": "line_cap",
+    "hash": "50b5b5313f8d1935"
+   },
+   {
+    "seed": 23373,
+    "score": 2677280,
+    "lines": 431,
+    "frames": 44863,
+    "end": "line_cap",
+    "hash": "fadcbbb65abc482e"
+   },
+   {
+    "seed": 23826,
+    "score": 2232160,
+    "lines": 399,
+    "frames": 42988,
+    "end": "game_over",
+    "hash": "cec61810cf92ad28"
+   },
+   {
+    "seed": 24173,
+    "score": 2279800,
+    "lines": 378,
+    "frames": 41562,
+    "end": "game_over",
+    "hash": "07f32ed6e4f774ce"
+   },
+   {
+    "seed": 24665,
+    "score": 2709360,
+    "lines": 429,
+    "frames": 45160,
+    "end": "game_over",
+    "hash": "fb653a8e1f8c095b"
+   },
+   {
+    "seed": 26033,
+    "score": 2675900,
+    "lines": 432,
+    "frames": 44887,
+    "end": "line_cap",
+    "hash": "269c69ffe8505998"
+   },
+   {
+    "seed": 26094,
+    "score": 2740120,
+    "lines": 426,
+    "frames": 44843,
+    "end": "game_over",
+    "hash": "279cdf028936c700"
+   },
+   {
+    "seed": 26135,
+    "score": 2723220,
+    "lines": 429,
+    "frames": 44644,
+    "end": "game_over",
+    "hash": "15dcc9bea132160f"
+   },
+   {
+    "seed": 27566,
+    "score": 2616760,
+    "lines": 430,
+    "frames": 44957,
+    "end": "line_cap",
+    "hash": "77c5e8f98ed78c23"
+   },
+   {
+    "seed": 27671,
+    "score": 2389940,
+    "lines": 429,
+    "frames": 44896,
+    "end": "game_over",
+    "hash": "8b4c29269590f2a8"
+   },
+   {
+    "seed": 27882,
+    "score": 2434540,
+    "lines": 431,
+    "frames": 43838,
+    "end": "line_cap",
+    "hash": "1555adf2d6381ac7"
+   },
+   {
+    "seed": 28908,
+    "score": 2490540,
+    "lines": 403,
+    "frames": 43300,
+    "end": "game_over",
+    "hash": "24f9384692fb8c2c"
+   },
+   {
+    "seed": 29469,
+    "score": 2723460,
+    "lines": 433,
+    "frames": 44569,
+    "end": "line_cap",
+    "hash": "ea7da2e3337bc206"
+   },
+   {
+    "seed": 29980,
+    "score": 2327140,
+    "lines": 383,
+    "frames": 42569,
+    "end": "game_over",
+    "hash": "cccd438a5abd4567"
+   },
+   {
+    "seed": 30217,
+    "score": 2122940,
+    "lines": 414,
+    "frames": 44148,
+    "end": "game_over",
+    "hash": "8494cf471795277b"
+   },
+   {
+    "seed": 32132,
+    "score": 2852740,
+    "lines": 433,
+    "frames": 44450,
+    "end": "line_cap",
+    "hash": "fb57fa9c99ce1b18"
+   },
+   {
+    "seed": 32172,
+    "score": 2552760,
+    "lines": 412,
+    "frames": 44628,
+    "end": "game_over",
+    "hash": "a310af08c50902bc"
+   },
+   {
+    "seed": 32181,
+    "score": 2808640,
+    "lines": 432,
+    "frames": 45369,
+    "end": "line_cap",
+    "hash": "098ddb03e26cbde6"
+   },
+   {
+    "seed": 32667,
+    "score": 2776860,
+    "lines": 418,
+    "frames": 43488,
+    "end": "game_over",
+    "hash": "34a9e1c6896aa6e4"
+   },
+   {
+    "seed": 32933,
+    "score": 2520840,
+    "lines": 430,
+    "frames": 46087,
+    "end": "line_cap",
+    "hash": "ea95eee571b5414c"
+   },
+   {
+    "seed": 33185,
+    "score": 2801520,
+    "lines": 433,
+    "frames": 45404,
+    "end": "line_cap",
+    "hash": "aa2fd355c88c7f38"
+   },
+   {
+    "seed": 33543,
+    "score": 2825240,
+    "lines": 432,
+    "frames": 45183,
+    "end": "line_cap",
+    "hash": "1119ba3ee061ceb0"
+   },
+   {
+    "seed": 33659,
+    "score": 2589840,
+    "lines": 433,
+    "frames": 45380,
+    "end": "line_cap",
+    "hash": "df934b042e5f3a6d"
+   },
+   {
+    "seed": 34384,
+    "score": 2207160,
+    "lines": 332,
+    "frames": 39016,
+    "end": "game_over",
+    "hash": "79a5c6ac7c6a6098"
+   },
+   {
+    "seed": 35263,
+    "score": 2626720,
+    "lines": 421,
+    "frames": 43176,
+    "end": "game_over",
+    "hash": "c365942283f04b1a"
+   },
+   {
+    "seed": 35902,
+    "score": 2551240,
+    "lines": 421,
+    "frames": 44493,
+    "end": "game_over",
+    "hash": "c37691efbb65c749"
+   },
+   {
+    "seed": 36337,
+    "score": 2720720,
+    "lines": 433,
+    "frames": 45472,
+    "end": "line_cap",
+    "hash": "508064d78788ba0f"
+   },
+   {
+    "seed": 36475,
+    "score": 2550300,
+    "lines": 429,
+    "frames": 45012,
+    "end": "game_over",
+    "hash": "596a76a7f689298a"
+   },
+   {
+    "seed": 36534,
+    "score": 2616520,
+    "lines": 432,
+    "frames": 44028,
+    "end": "line_cap",
+    "hash": "9fe223694df05c20"
+   },
+   {
+    "seed": 37524,
+    "score": 2819640,
+    "lines": 433,
+    "frames": 44545,
+    "end": "line_cap",
+    "hash": "0b6ef5d76fc06c25"
+   },
+   {
+    "seed": 37843,
+    "score": 2815780,
+    "lines": 433,
+    "frames": 45386,
+    "end": "line_cap",
+    "hash": "09aca0b3c63c8c86"
+   },
+   {
+    "seed": 38386,
+    "score": 2925420,
+    "lines": 423,
+    "frames": 44414,
+    "end": "game_over",
+    "hash": "81ba0551c14cdae2"
+   },
+   {
+    "seed": 38439,
+    "score": 2729080,
+    "lines": 416,
+    "frames": 44229,
+    "end": "game_over",
+    "hash": "93c766e6d94c9278"
+   },
+   {
+    "seed": 39333,
+    "score": 3097900,
+    "lines": 433,
+    "frames": 44565,
+    "end": "line_cap",
+    "hash": "8cd6b028628570e5"
+   },
+   {
+    "seed": 39390,
+    "score": 1991400,
+    "lines": 347,
+    "frames": 40132,
+    "end": "game_over",
+    "hash": "baac0d77c352b627"
+   },
+   {
+    "seed": 40253,
+    "score": 2916060,
+    "lines": 431,
+    "frames": 44467,
+    "end": "line_cap",
+    "hash": "4315b4c508b75358"
+   },
+   {
+    "seed": 40730,
+    "score": 2958240,
+    "lines": 433,
+    "frames": 44267,
+    "end": "line_cap",
+    "hash": "f95d24bd69055670"
+   },
+   {
+    "seed": 41794,
+    "score": 2786900,
+    "lines": 432,
+    "frames": 45122,
+    "end": "line_cap",
+    "hash": "e43c32d2bd658992"
+   },
+   {
+    "seed": 42258,
+    "score": 2721640,
+    "lines": 432,
+    "frames": 44547,
+    "end": "line_cap",
+    "hash": "610010725290666a"
+   },
+   {
+    "seed": 42415,
+    "score": 2649060,
+    "lines": 429,
+    "frames": 44617,
+    "end": "game_over",
+    "hash": "51e689f47535db7c"
+   },
+   {
+    "seed": 44525,
+    "score": 2045020,
+    "lines": 349,
+    "frames": 40367,
+    "end": "game_over",
+    "hash": "c052b5f275d4d76e"
+   },
+   {
+    "seed": 44904,
+    "score": 2354300,
+    "lines": 414,
+    "frames": 44143,
+    "end": "game_over",
+    "hash": "8b81221ed0afdb91"
+   },
+   {
+    "seed": 46136,
+    "score": 2764520,
+    "lines": 429,
+    "frames": 44313,
+    "end": "game_over",
+    "hash": "834f101952fe562e"
+   },
+   {
+    "seed": 46588,
+    "score": 2970840,
+    "lines": 429,
+    "frames": 45045,
+    "end": "game_over",
+    "hash": "56317f8af1a5222a"
+   },
+   {
+    "seed": 46951,
+    "score": 2652300,
+    "lines": 432,
+    "frames": 44386,
+    "end": "line_cap",
+    "hash": "f0117fbf4c308f8b"
+   },
+   {
+    "seed": 47390,
+    "score": 2657900,
+    "lines": 430,
+    "frames": 45176,
+    "end": "line_cap",
+    "hash": "189065db568a026d"
+   },
+   {
+    "seed": 47877,
+    "score": 2712140,
+    "lines": 424,
+    "frames": 44842,
+    "end": "game_over",
+    "hash": "4d3035bb15343241"
+   },
+   {
+    "seed": 48888,
+    "score": 2692040,
+    "lines": 429,
+    "frames": 44771,
+    "end": "game_over",
+    "hash": "0c887d34f6dcc76f"
+   },
+   {
+    "seed": 49162,
+    "score": 2631680,
+    "lines": 432,
+    "frames": 44146,
+    "end": "line_cap",
+    "hash": "14e8e87d2ed5d0e0"
+   },
+   {
+    "seed": 49220,
+    "score": 2706600,
+    "lines": 422,
+    "frames": 43990,
+    "end": "game_over",
+    "hash": "3ed0be9a29ef3a0e"
+   },
+   {
+    "seed": 50340,
+    "score": 2624760,
+    "lines": 421,
+    "frames": 44186,
+    "end": "game_over",
+    "hash": "4a24e7468b2882e1"
+   },
+   {
+    "seed": 50665,
+    "score": 2431500,
+    "lines": 386,
+    "frames": 41986,
+    "end": "game_over",
+    "hash": "143949c8540a699d"
+   },
+   {
+    "seed": 50894,
+    "score": 2976700,
+    "lines": 433,
+    "frames": 44236,
+    "end": "line_cap",
+    "hash": "ceca30f1847c0065"
+   },
+   {
+    "seed": 51340,
+    "score": 2686540,
+    "lines": 433,
+    "frames": 44692,
+    "end": "line_cap",
+    "hash": "34062c205c28caf3"
+   },
+   {
+    "seed": 52596,
+    "score": 2670120,
+    "lines": 432,
+    "frames": 45516,
+    "end": "line_cap",
+    "hash": "0e0eddf2aae72115"
+   },
+   {
+    "seed": 52766,
+    "score": 2627320,
+    "lines": 433,
+    "frames": 45467,
+    "end": "line_cap",
+    "hash": "4e8fa00504b93307"
+   },
+   {
+    "seed": 53397,
+    "score": 2814600,
+    "lines": 433,
+    "frames": 44819,
+    "end": "line_cap",
+    "hash": "ed35748aa77cdd44"
+   },
+   {
+    "seed": 53528,
+    "score": 2744760,
+    "lines": 432,
+    "frames": 44878,
+    "end": "line_cap",
+    "hash": "8e2212cd53227af6"
+   },
+   {
+    "seed": 55208,
+    "score": 2782200,
+    "lines": 406,
+    "frames": 44531,
+    "end": "game_over",
+    "hash": "30840951e90a6a81"
+   },
+   {
+    "seed": 55562,
+    "score": 2622280,
+    "lines": 416,
+    "frames": 43588,
+    "end": "game_over",
+    "hash": "f9b4ab60899bb708"
+   },
+   {
+    "seed": 56361,
+    "score": 2757220,
+    "lines": 433,
+    "frames": 45116,
+    "end": "line_cap",
+    "hash": "c7774214f0ba4845"
+   },
+   {
+    "seed": 56804,
+    "score": 2796400,
+    "lines": 433,
+    "frames": 44198,
+    "end": "line_cap",
+    "hash": "76bb6f4472b90a62"
+   },
+   {
+    "seed": 56835,
+    "score": 2644940,
+    "lines": 433,
+    "frames": 44342,
+    "end": "line_cap",
+    "hash": "886824d582ff6cef"
+   },
+   {
+    "seed": 57373,
+    "score": 1837040,
+    "lines": 312,
+    "frames": 37254,
+    "end": "game_over",
+    "hash": "e68fb2ee0aed4fba"
+   },
+   {
+    "seed": 57441,
+    "score": 2271740,
+    "lines": 368,
+    "frames": 41453,
+    "end": "game_over",
+    "hash": "1129841a3db26d58"
+   },
+   {
+    "seed": 57942,
+    "score": 2467440,
+    "lines": 432,
+    "frames": 44937,
+    "end": "line_cap",
+    "hash": "fc396e27c15356de"
+   },
+   {
+    "seed": 58391,
+    "score": 2255220,
+    "lines": 424,
+    "frames": 44922,
+    "end": "game_over",
+    "hash": "4ac2efe5534d207b"
+   },
+   {
+    "seed": 58643,
+    "score": 2545640,
+    "lines": 409,
+    "frames": 44128,
+    "end": "game_over",
+    "hash": "47f31077a5ae066f"
+   },
+   {
+    "seed": 60081,
+    "score": 2483880,
+    "lines": 398,
+    "frames": 43286,
+    "end": "game_over",
+    "hash": "b0be2d19cb16f966"
+   },
+   {
+    "seed": 60904,
+    "score": 2498000,
+    "lines": 421,
+    "frames": 44229,
+    "end": "game_over",
+    "hash": "d137b8b28ecd9115"
+   },
+   {
+    "seed": 62348,
+    "score": 2640440,
+    "lines": 433,
+    "frames": 44912,
+    "end": "line_cap",
+    "hash": "c2eb677063af2adf"
+   },
+   {
+    "seed": 62453,
+    "score": 2415560,
+    "lines": 387,
+    "frames": 42942,
+    "end": "game_over",
+    "hash": "359698cf0ce69a11"
+   },
+   {
+    "seed": 64220,
+    "score": 2526000,
+    "lines": 433,
+    "frames": 45679,
+    "end": "line_cap",
+    "hash": "dffabcc6695ad378"
+   },
+   {
+    "seed": 65465,
+    "score": 2712260,
+    "lines": 429,
+    "frames": 46150,
+    "end": "game_over",
+    "hash": "f05125964be0264c"
+   },
+   {
+    "seed": 65514,
+    "score": 2249140,
+    "lines": 347,
+    "frames": 40509,
+    "end": "game_over",
+    "hash": "b883af8a3ce57d2d"
+   }
+  ]
+ }
+}
