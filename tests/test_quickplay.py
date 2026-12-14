@@ -412,3 +412,12 @@ def test_a_new_017_game_plays_the_commit_rollout_agent():
                                    formats=[fmt])))
     assert episode["agent"] == "commit_rollout"
     assert episode["inputs"] == expected["inputs"] and episode["result"]["frames"] == 1500
+
+
+def test_timing_study_is_not_a_suite_but_bad_suites_still_report_errors(tmp_path):
+    assert "058-real-time" not in cli._experiments()
+    path = tmp_path / "config.json"
+    path.write_text('{"agents": [], "seeds": []}')
+    assert not cli._own_harness(path)
+    path.write_text("invalid")
+    assert not cli._own_harness(path)

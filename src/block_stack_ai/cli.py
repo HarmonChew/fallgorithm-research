@@ -66,6 +66,9 @@ def _own_harness(path: Path) -> bool:
         return False
     if not isinstance(value, dict) or "frame_limit" in value:
         return False
+    # Timing studies describe agents and seeds, but dispatch their own arms.
+    if {"driver", "arms", "commands"} <= value.keys() and "script" not in value:
+        return True
     return {"agent", "line_cap"} <= value.keys() or not {"script", "seeds", "agents"} & value.keys()
 
 

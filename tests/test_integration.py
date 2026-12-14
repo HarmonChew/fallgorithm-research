@@ -297,7 +297,7 @@ def test_hidden_rows_survive_a_later_clear_below_the_ceiling():
         game.set_board(board((0,), 1))
         _, first = lock(game, "O", 1, -1)
         assert first.lines_cleared == 1
-        hidden = game.state.hidden_rows
+        hidden = tuple(map(tuple, game.state.hidden_rows))
         assert all(hidden[1][:2])  # the O left minos above the ceiling
 
         # A later mid-field clear, far below the occupied hidden row.
@@ -306,7 +306,7 @@ def test_hidden_rows_survive_a_later_clear_below_the_ceiling():
         state, events = lock(game, "O", 1, 10)
         settled, cleared = settle(grid, "O", 0, 1, 10)
         assert events.lines_cleared == cleared == 1
-        assert state.hidden_rows == hidden  # the buffer never moves or clears
+        assert tuple(map(tuple, state.hidden_rows)) == hidden  # the buffer never moves or clears
         assert board_grid(state.board, state.hidden_rows) == settled
 
         # A later double clear, also far below the occupied hidden row.
@@ -315,7 +315,7 @@ def test_hidden_rows_survive_a_later_clear_below_the_ceiling():
         state, events = lock(game, "O", 1, 8)
         settled, cleared = settle(grid, "O", 0, 1, 8)
         assert events.lines_cleared == cleared == 2
-        assert state.hidden_rows == hidden
+        assert tuple(map(tuple, state.hidden_rows)) == hidden
         assert board_grid(state.board, state.hidden_rows) == settled
 
 

@@ -526,3 +526,23 @@ pre code {
 .table-scroll table {
   margin-bottom: 0 !important;
 }
+
+/* Keep the paper legible at phone widths and on narrow desktop displays. */
+.publication-title, .publication-subtitle { text-wrap: balance; }
+#content .content { line-height: 1.65; overflow-wrap: anywhere; }
+#content pre { text-align: left; }
+.publication-links { display: flex; justify-content: center; flex-wrap: wrap; }
+.fancy_text_color, .toc a.is-active { color: #245fbe; }
+@media screen and (max-width: 768px) {
+  .publication-header { padding: 1.8rem 1rem 0; }
+  .publication-title.title { font-size: clamp(1.65rem, 7.4vw, 2rem); }
+  .publication-subtitle.subtitle { font-size: 1rem; }
+  .publication-links .button { font-size: .85rem; margin: 4px; }
+  #content .section { padding: 1.5rem 1.15rem; }
+  #content .content figure { margin-left: 0; margin-right: 0; }
+  .metric-value { font-size: clamp(1rem, 5vw, 1.35rem); }
+  .metric-card { padding: .75rem .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

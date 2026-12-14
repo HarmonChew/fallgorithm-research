@@ -1,6 +1,6 @@
 """Build the whitepaper's data (docs/static/data/) from the committed experiment records.
 
-    .venv/bin/python scripts/build_whitepaper_data.py [--arena ../block-stack-arena]
+    .venv/bin/python scripts/build_whitepaper_data.py [--arena ../block-stack-arena]  # optional override
 
 Writes:
 
@@ -13,10 +13,10 @@ Writes:
   checks each against it).
 * ``comparison-20hz.csv`` / ``comparison-30hz.csv``: one row a game of the two
   ``comparison`` runs (``runs/039/v36-comparison.jsonl``, ``runs/041eval/
-  comparison-d3v18.jsonl``; runs/ is not committed, so these CSVs are the retained copy).
+  comparison-d3v18.jsonl``; both archived under experiments/release-evidence).
 * ``games.json``: the demo games, each one's controller input (one byte a frame, gzipped,
   base64) with its seed and the final score, lines and state hash the replay must reach.
-  Four are Block Stack Arena's recordings of the two record agents (same engine,
+  Three are Block Stack Arena's recordings of the two record agents (same engine,
   ``npm run verify``), two are a held-out seed played by ``v39r`` (031b's stored game) and
   by ``d3v18`` (``docs/static/data/sources/d3v18-heldout-36234.json``, replayed by
   ``block-stack-arena/tools/make_bots.py``'s ``record_game`` at fallgorithm 5cb6fb5 and
@@ -31,6 +31,7 @@ import argparse
 import base64
 import csv
 import gzip
+import hashlib
 import json
 import statistics
 import sys
@@ -42,6 +43,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from block_stack_ai import experiment039 as e39  # noqa: E402
 
 EXP = ROOT / "experiments"
+ARCHIVE = EXP / "release-evidence"
 OUT = ROOT / "docs" / "static" / "data"
 BANDS = ("18", "19-28", "29-38", "39+")
 
@@ -155,10 +157,22 @@ def progression() -> list[dict]:
     return rows
 
 
-def read_rows(path: Path) -> list[dict]:
-    rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+def archived_rows(source: str) -> list[dict]:
+    entry = load(ARCHIVE / "manifest.json")[source]
+    path = ARCHIVE / entry["archive"]
+    if hashlib.sha256(path.read_bytes()).hexdigest() != entry["archive_sha256"]:
+        raise ValueError(f"{path}: archive checksum mismatch")
+    with gzip.open(path, "rt", encoding="utf-8") as handle:
+        rows = [json.loads(line) for line in handle]
+    if len(rows) != entry["rows"]:
+        raise ValueError(f"{path}: unexpected record count")
+    return rows
+
+
+def read_rows(source: str) -> list[dict]:
+    rows = archived_rows(source)
     if len(rows) != 2000 or len({r["seed"] for r in rows}) != 2000:
-        raise ValueError(f"{path}: not 2,000 distinct games")
+        raise ValueError(f"{source}: not 2,000 distinct games")
     return sorted(rows, key=lambda r: r["seed"])
 
 
@@ -250,8 +264,8 @@ def games(arena: Path) -> list[dict]:
     stored = load_gz(EXP / "031-v39-retuned-cap" / "games" / "heldout-v39r.json.gz")
     v39r = next(e for e in stored["episodes"] if e["seed"] == seed)
     d3game = load(OUT / "sources" / f"d3v18-heldout-{seed}.json")
-    row = next(json.loads(line) for line in (ROOT / "runs" / "041eval" / "heldout-d3v18.jsonl")
-               .read_text().splitlines() if f'"seed":{seed},' in line)
+    row = next(r for r in archived_rows("runs/041eval/heldout-d3v18.jsonl")
+               if r["seed"] == seed)
     if (d3game["score"], d3game["final_state_hash"]) != (row["score"], row["final_state_hash"]):
         raise ValueError("the d3v18 contrast game is not 041's held-out game")
     result = v39r["result"]
@@ -282,13 +296,13 @@ def load_gz(path: Path):
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--arena", type=Path, default=ROOT.parent / "block-stack-arena")
+    parser.add_argument("--arena", type=Path, default=ARCHIVE / "arena")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     reference = load(EXP / "039-comparison-betatetris" / "reference" / "betatetris-18f.json")
     mix = load(EXP / "039-comparison-betatetris" / "clear_mix.json")
-    v36 = read_rows(ROOT / "runs" / "039" / "v36-comparison.jsonl")
-    d3 = read_rows(ROOT / "runs" / "041eval" / "comparison-d3v18.jsonl")
+    v36 = read_rows("runs/039/v36-comparison.jsonl")
+    d3 = read_rows("runs/041eval/comparison-d3v18.jsonl")
     if {r["agent"] for r in v36} != {"v36"} or {r["agent"] for r in d3} != {"d3v18"}:
         raise ValueError("comparison rows of another agent")
     if [r["seed"] for r in v36] != [r["seed"] for r in d3]:

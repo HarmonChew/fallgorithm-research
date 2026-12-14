@@ -6,9 +6,30 @@ Written 2026-12-11 after the owner's decision to stop active AI development on F
 - **20 Hz / 300 ms:** `v36` — **1,915,044** held-out (`012`, 1,000 seeds); **1,928,637** on `comparison` (2,000 seeds), **+48,795** (95% `+36,860..+60,725`) vs BetaTetris Normal/high ([036 notes](experiments/036-20hz-full-reteach/notes.md), [039 notes](experiments/039-comparison-betatetris/notes.md)).
 - **30 Hz / 300 ms:** `d3v18` — **2,567,392** held-out (`012`, 1,000 seeds); **2,580,785** on `comparison` (2,000 seeds), **+118,546** (95% `+103,835..+132,829`) vs BetaTetris Normal/high ([041 notes](experiments/041-30hz-deeper-search/notes.md)).
 
-This plan closes Fallgorithm cleanly in the style of `../chess-model/PLAN-close.md` and `../chess-model-public/`: first updating Block Stack Web (`../block-stack-arena`) with both refreshed record bots and a live browser AI with on-the-go tap speed and reaction time controls, then publishing an interactive technical whitepaper in `docs/`, then archiving and verifying the repository. **No step runs until the owner approves this plan.**
+## Closeout review · 14 December 2026
+
+**[Fallgorithm v1.0](https://github.com/HarmonChew/fallgorithm/releases/tag/v1.0) is published.** Active research ended on December 11. Only the 30 Hz agent met both score targets. The proposed tablebase was dropped. Experiments [058](experiments/058-real-time/notes.md) and [059](experiments/059-faster-browser-ai/notes.md) measured real-time performance separately.
+
+The original repository is now [fallgorithm-research](https://github.com/HarmonChew/fallgorithm-research). The [public repository](https://github.com/HarmonChew/fallgorithm) contains the two final agents and five networks. The December 11 proposal below is historical. The following results and release sequence supersede its checklist.
+
+### Verified locally
+
+- Launcher discovery now excludes timing studies and still reports malformed playable configurations. The historical array comparison checks each hidden cell across clears.
+- The [archives](experiments/release-evidence/README.md) retain the original evaluation results, 041 table, controller recordings and source metadata needed to rebuild the paper. [Five network checksums](SHA256SUMS) match.
+- The public runner played 28 games per final agent in held-out order. All 56 outcomes matched. Input digests matched for all 28 v36 games. The original d3v18 records did not contain complete inputs, so the new d3v18 digests are reference outputs for future checks. Historical gates for 041 checked v39r.
+- The current non-integration suite passed 851 tests in six groups. One 037 check skipped because the study ended before seeds were drawn. Another 164 unit checks and 30 integration checks passed with the reconstructed historical engine. The final engine passed 40 further non-desktop integrations and 27 of the same 30 historical integrations. The three expected failures verify the older engine identity. See [reproduction instructions](REPRODUCE.md).
+- At Arena revision `3e646db`, 12 tests, the production build, 1,000 bot replays and six WebAssembly AI parity games passed. [Live AI](https://block-stack-web.harmonchew.dev/) loaded five networks and ran with eight threads. A browser test without cross-origin isolation exercised the one-thread fallback.
+- The final public runner matched all 56 held-out outcomes and the prior verification run’s controller digests. The public [paper](https://harmonchew.github.io/fallgorithm/) compares the two agents on seed 58643. The research edition in this repository keeps the original five replays for historical context.
+
+### Publication
+
+Release [v1.0](https://github.com/HarmonChew/fallgorithm/releases/tag/v1.0) points to `2b153b9`. A fresh clone passed seven release tests, verified all checksums and both replays, and reproduced the two score differences and their intervals. The hosted and offline papers passed browser checks at 320, 390 and 1,280 pixels. The downloaded HTML, PDF and source ZIP matched the published checksums.
+
+The [issue review](CLOSEOUT-ISSUES.md) records recommendations for the remaining research issues. Leave merges and issue disposition to human review.
 
 ---
+
+## Original proposal · 11 December 2026
 
 ## 0. Short Version
 

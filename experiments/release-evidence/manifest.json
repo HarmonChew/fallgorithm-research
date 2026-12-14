@@ -1,0 +1,26 @@
+{
+  "runs/039/v36-comparison.jsonl": {
+    "original_sha256": "572268bdc360bfbd76002ff95df8c2ee4f4b61f740da9cbb1d094f819a445899",
+    "archive": "v36-comparison.jsonl.gz",
+    "rows": 2000,
+    "archive_sha256": "dc0ef260dd4de5684c5cd251561144c42296380be752fc455ad80c66f290c012"
+  },
+  "runs/039/v39r-comparison.jsonl": {
+    "original_sha256": "c84d3d82d2caebfd371379b15c9eb5383b6fc232df4bd04397a287c375654fa3",
+    "archive": "v39r-comparison.jsonl.gz",
+    "rows": 2000,
+    "archive_sha256": "116a2b8dd567804c7fbf20a8bf3a899612e6ff79dbab8c88d98f29efd7611d05"
+  },
+  "runs/041eval/comparison-d3v18.jsonl": {
+    "original_sha256": "41b06d4cba3a2895320e1834b4a40afffd03ac4f80df14d4be47f38cb0a7156c",
+    "archive": "comparison-d3v18.jsonl.gz",
+    "rows": 2000,
+    "archive_sha256": "3e54367c690a86a223561de841e5fc990c89dd5437848057b3e8d2cab675654a"
+  },
+  "runs/041eval/heldout-d3v18.jsonl": {
+    "original_sha256": "df0b4e13fabc99918cfa1aeaf835da8463b3cb2e46e0058b2fa63ae96a839aae",
+    "archive": "heldout-d3v18.jsonl.gz",
+    "rows": 1000,
+    "archive_sha256": "b192de9c2355f00416769e5ea3f47724bc794f24e9c791885431fa5d4c8331c2"
+  }
+}

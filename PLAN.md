@@ -1,5 +1,7 @@
 # Fallgorithm plan
 
+> **Research closed · 2026-12-11.** The final score records are v36 at 20 Hz and d3v18 at 30 Hz. See the [results](README.md), [stopping decision](experiments/REPLAN-2026-12.md) and [release checklist](PLAN-close.md). This document preserves the historical decision process. Later timing studies 058 and 059 did not change the records.
+
 Written 2026-11-19. This is the plan the project lead follows. It replaces
 [experiments/ROADMAP-after-037.md](experiments/ROADMAP-after-037.md) as the order of work;
 that file, [ROADMAP-after-024.md](experiments/ROADMAP-after-024.md) and
@@ -164,6 +166,8 @@ BLOCK_STACK_ROOT=../block-stack-legacy-8ca4158 PYTHONPATH=src .venv/bin/python -
 ```
 
 ## 3. The order
+
+**Closed.** No further score experiment is scheduled. The order below records the original plan.
 
 ### Next steps (owner, 2026-11-26)
 
